@@ -1,0 +1,27 @@
+# LE1 — Empirical Distribution of Intervener Complexity
+# Install with: pip install -r requirements.txt
+
+# Core parsing
+conllu>=4.4.2
+
+# Graph construction and traversal
+networkx>=2.8.8
+
+# Data manipulation
+pandas>=1.5.3
+numpy>=1.23.5
+
+# Visualisation
+matplotlib>=3.6.3
+seaborn>=0.12.2
+
+# Statistical analysis
+scipy>=1.9.3
+
+# Notebook (optional, for local Jupyter use)
+notebook>=6.5.4
+ipykernel>=6.21.0
+
+# Utility (used in Colab version)
+requests>=2.28.2
+tqdm>=4.64.1
